@@ -20,7 +20,7 @@ jobs:
         name: Lint and build
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - uses: actions/setup-node@v4
               with:
@@ -48,7 +48,7 @@ jobs:
             # AC-PERF-03 expects the plugin folder to be named
             # wordpress-for-designers; wp-env names it after the checkout
             # folder, which is the repository name here.
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - uses: actions/setup-node@v4
               with:
@@ -81,7 +81,7 @@ jobs:
         runs-on: ubuntu-latest
         timeout-minutes: 30
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - uses: actions/setup-node@v4
               with:
@@ -112,7 +112,7 @@ jobs:
         runs-on: ubuntu-latest
         timeout-minutes: 30
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v7
 
             - uses: actions/setup-node@v4
               with:
