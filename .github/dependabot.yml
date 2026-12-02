@@ -1,0 +1,34 @@
+version: 2
+
+# Weekly version updates for the npm packages and for the actions the
+# workflows use. Security updates are switched on in the repository's
+# settings, not here.
+
+updates:
+    - package-ecosystem: npm
+      directory: /
+      schedule:
+          interval: weekly
+      open-pull-requests-limit: 5
+      groups:
+          wordpress:
+              patterns:
+                  - '@wordpress/*'
+          dev-tooling:
+              dependency-type: development
+              exclude-patterns:
+                  - '@wordpress/*'
+      ignore:
+          # The plugin builds against the WordPress that has shipped. A major
+          # bump of a WordPress package is checked by hand against
+          # spec/api-allowlist.md.
+          - dependency-name: '@wordpress/*'
+            update-types:
+                - version-update:semver-major
+
+    - package-ecosystem: github-actions
+      directories:
+          - /
+          - /.github/actions/*
+      schedule:
+          interval: weekly
