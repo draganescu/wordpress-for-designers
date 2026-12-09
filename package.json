@@ -19,18 +19,18 @@
         "perf:report": "node tools/perf-bundle.mjs > artifacts/perf/bundle.jsonl && node tools/perf-report.mjs --head artifacts/perf --budgets tests/perf/budgets.json"
     },
     "dependencies": {
-        "@wordpress/admin-ui": "^3.2.0",
-        "@wordpress/dataviews": "^22.1.0",
-        "@wordpress/global-styles-engine": "2.2.0",
-        "@wordpress/global-styles-ui": "2.0.0",
+        "@wordpress/admin-ui": "^3.3.0",
+        "@wordpress/dataviews": "^22.2.0",
+        "@wordpress/global-styles-engine": "2.3.0",
+        "@wordpress/global-styles-ui": "2.3.0",
         "@wordpress/icons": "^21.0.0",
-        "@wordpress/ui": "^0.27.0"
+        "@wordpress/ui": "^0.28.0"
     },
     "devDependencies": {
         "@playwright/test": "^1.50.0",
-        "@wordpress/e2e-test-utils-playwright": "^3.3.0",
-        "@wordpress/env": "^12.2.0",
-        "@wordpress/scripts": "^37.2.0",
+        "@wordpress/e2e-test-utils-playwright": "^3.4.0",
+        "@wordpress/env": "^12.3.0",
+        "@wordpress/scripts": "^37.3.0",
         "@wordpress/theme": "^5.0.0",
         "@wordpress/theme-build-tools": "^1.1.0"
     }
